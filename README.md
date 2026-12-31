@@ -54,3 +54,4 @@ Team Number 2:- 2620030083 - Y. Naga Amrutha
 
 
 Placeme – Making Campus Placement Management More Organized.
+Placeme is a Java-based Campus Placement Scheduler designed to streamline and organize campus placement activities and scheduling workflows. Built using core Data Structures and Algorithms, it provides an efficient, structured solution to real-world placement management challenges.
